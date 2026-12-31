@@ -11,6 +11,10 @@ PowerPoint files.
 
 **[SynckHub PDF](https://github.com/SynckHub/pdf)** does everything you need with a PDF: read, edit, comment, fill in, sign, compare and redact.
 
+| SynckHub Folio | SynckHub PDF |
+|---|---|
+| [![A slide in SynckHub Folio that shows the numbers of a sheet](folio.png)](https://github.com/SynckHub/folio) | [![Two versions of an agreement compared in SynckHub PDF](pdf.png)](https://github.com/SynckHub/pdf) |
+
 Both are free, need no account, and run on macOS and Windows. Your own Claude or ChatGPT can work in them with you.
 
 ## Remember: the version control
