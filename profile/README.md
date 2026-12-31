@@ -3,7 +3,7 @@
 Open-source apps for the work everyone does: writing, calculating, presenting, signing.
 No account, no subscription, and your files stay yours.
 
-### <img src="https://raw.githubusercontent.com/SynckHub/folio/main/apps/folio/icon/folio.svg" width="28" align="top" alt=""> [Folio](https://github.com/SynckHub/folio)
+### <img src="https://raw.githubusercontent.com/SynckHub/folio/main/apps/folio/icon/folio-border.svg" width="28" align="top" alt=""> [Folio](https://github.com/SynckHub/folio)
 
 **Your whole office in one app.** Documents, sheets and presentations live in one file and share their numbers: change
 a figure in the sheet, and the report and the slide change too. It opens and saves Word, Excel and PowerPoint files, and
