@@ -1,27 +1,33 @@
-# Free your documents
+# Own your work. All of it.
 
-Open-source apps for the work everyone does: writing, calculating, presenting, signing.
-No account, no subscription, and your files stay yours.
+The apps you work in, the version control that remembers every change, and the server that shares it with your team.
+All open source, for people and AI agents. Use one part, or all of them together.
 
-### <img src="https://raw.githubusercontent.com/SynckHub/folio/main/apps/folio/icon/folio-border.svg" width="28" align="top" alt=""> [SynckHub Folio](https://github.com/SynckHub/folio)
+## Work: the apps
 
-**Your whole office in one app.** Documents, sheets and presentations live in one file and share their numbers: change
-a figure in the sheet, and the report and the slide change too. It opens and saves Word, Excel and PowerPoint files, and
-its own files are plain text that any person, tool or AI agent can read.
+**[SynckHub Folio](https://github.com/SynckHub/folio)** is a whole office in one app. Documents, sheets and presentations live in one file and share
+their numbers: change a figure in the sheet, and the report and the slide change too. It opens and saves Word, Excel and
+PowerPoint files.
 
-### <img src="https://raw.githubusercontent.com/SynckHub/pdf/main/apps/pdf/icon/pdf-reader.svg" width="28" align="top" alt=""> [SynckHub PDF](https://github.com/SynckHub/pdf)
+**[SynckHub PDF](https://github.com/SynckHub/pdf)** does everything you need with a PDF: read, edit, comment, fill in, sign, compare and redact.
 
-**Everything you need to do with a PDF.** Read it, edit it, comment, fill it in, sign it, compare two versions, and
-redact what others must not see.
+Both are free, need no account, and run on macOS and Windows. Your own Claude or ChatGPT can work in them with you.
 
-### <img src="https://avatars.githubusercontent.com/SynckHub?s=56" width="28" align="top" alt=""> [Synck](https://github.com/SynckHub/synck)
+## Remember: the version control
 
-**Like Git, for everything that isn't code.** Files, conversations and email with their whole history, in a folder you
-own. To keep it on a server of your own, there is [SynckHub Community](https://github.com/SynckHub/synckhub).
+**[Synck](https://github.com/SynckHub/synck)** is like Git, for everything that isn't code. It keeps files, conversations and email with their whole
+history, in a folder you own. You can see who changed what, whether a person or an AI agent, and check that nothing was
+altered.
+
+## Share: the server
+
+**[SynckHub Community](https://github.com/SynckHub/synckhub)** puts your Synck repositories on a server of your own. Every person, device and agent gets its own
+access, to read or to write, and you can take it back at any time. Nobody overwrites anybody else's work.
+
+[SynckHub](https://synckhub.com), our system of record for firms, is built on the same open core. You can take your files and their history out
+of it and run them on your own server.
 
 ---
-
-Both apps run on macOS and Windows, and your own Claude or ChatGPT can work in them with you.
 
 **Join in.** Tell us what doesn't work or what you miss in the issues of each project, or send a pull request.
 SynckHub Folio, SynckHub PDF and Synck are under the Apache License 2.0, and SynckHub Community is under the AGPL 3.0.
